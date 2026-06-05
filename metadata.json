@@ -1,0 +1,6 @@
+{
+  "name": "Scrabble Arena",
+  "description": "Console d'arbitrage professionnelle et panthéon du Gbolo pour clubs de Scrabble. Gestion de rotations, scores en direct, arbitrage assisté par IA, et historique des duels légendaires.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
